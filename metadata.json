@@ -1,0 +1,6 @@
+{
+  "name": "Kristy Homes",
+  "description": "Premium multi-page real estate platform with high-converting property listings, dynamic payment simulation, and a full-featured admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
