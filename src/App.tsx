@@ -383,7 +383,7 @@ export default function App() {
                       setActiveTab('properties');
                       window.scrollTo({ top: 0, behavior: 'smooth' });
                     }}
-                    className="w-full bg-[#111111] hover:bg-[#D4AF37] hover:text-black text-white font-sans font-bold text-xs uppercase tracking-widest py-3 rounded mt-4 flex items-center justify-center space-x-2 transition-all cursor-pointer shadow-lg"
+                    className="w-full bg-red-600 hover:bg-red-700 text-white font-sans font-bold text-xs uppercase tracking-widest py-3 rounded mt-4 flex items-center justify-center space-x-2 transition-all cursor-pointer shadow-lg"
                   >
                     <Search className="h-4 w-4" />
                     <span>Search Luxury Collection</span>
